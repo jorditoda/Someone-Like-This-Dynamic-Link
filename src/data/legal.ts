@@ -7,7 +7,7 @@ export const legal = {
     },
     content: `# Privacy Policy
 
-**Effective date:** 23 November 2026
+**Effective date:** 30 November 2026
 
 ## Who we are
 
@@ -25,7 +25,7 @@ Someone Like This (the "App") is a mobile game published by Yapplic ("we", "us")
 
 **Push notifications.** If you allow them, we use OneSignal to send you notifications about your games.
 
-**Ads.** The free version shows ads served by Google AdMob, which may use your device's advertising identifier. In the European Economic Area we ask for your consent (GDPR) before showing personalised ads, and you can change your choice later.
+**Ads.** The free version shows ads served by Google AdMob, which may use your device's advertising identifier. On iOS, the App asks for your permission with App Tracking Transparency before using the advertising identifier. If you do not allow it, ads do not use this identifier. You can change your choice in Settings > Privacy & Security > Tracking. In the European Economic Area we ask for your consent (GDPR) before showing personalised ads, and you can change your choice later.
 
 **Analytics and crashes.** We use Firebase Analytics and Firebase Crashlytics to understand how the App is used and to fix errors. They may collect device information, app usage and crash reports.
 
@@ -225,7 +225,7 @@ info@yapplic.com
     },
     content: `# Terms and Conditions
 
-**Effective Date:** 17/12/2024
+**Effective Date:** 30 November 2026
 
 ## Introduction
 
@@ -234,7 +234,7 @@ Welcome to Like This (the "App"). These Terms and Conditions ("Terms") govern yo
 ## Use of the App
 
 ### 1. Eligibility
-To use our App, you must be at least [Insert Age] years old and capable of entering into a legally binding agreement. By using the App, you represent and warrant that you meet these eligibility requirements.
+To use our App, you must be at least 13 years old and capable of entering into a legally binding agreement. By using the App, you represent and warrant that you meet these eligibility requirements.
 
 ### 2. User Accounts
 - **Registration:** You may be required to create an account to access certain features of the App. You must provide accurate and complete information when creating your account.
@@ -248,10 +248,16 @@ You agree not to:
 - Upload or transmit any viruses, malware, or other harmful code.
 - Attempt to gain unauthorized access to any part of the App or to other accounts, systems, or networks connected to the App.
 
+## Purchases and subscriptions
+
+The App offers in-app purchases and may offer subscriptions. Payments, renewals and cancellations are handled by Apple (App Store) or Google (Google Play), under the terms of your account with them. You can manage or cancel a subscription in the settings of your App Store or Google Play account.
+
+For purchases made on the App Store, [Apple's standard End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
+
 ## Intellectual Property
 
 ### 1. Ownership
-All content and materials available on the App, including but not limited to text, graphics, logos, and software, are the property of [Your Company Name] or its licensors and are protected by intellectual property laws.
+All content and materials available on the App, including but not limited to text, graphics, logos, and software, are the property of Yapplic or its licensors and are protected by intellectual property laws.
 
 ### 2. License
 We grant you a limited, non-exclusive, non-transferable license to access and use the App for your personal, non-commercial use. This license is subject to your compliance with these Terms.
@@ -267,7 +273,7 @@ You may not:
 The App is provided on an "as is" and "as available" basis. We make no warranties or representations about the accuracy or completeness of the content available on or through the App. We disclaim all warranties, whether express or implied, including any warranties of merchantability, fitness for a particular purpose, and non-infringement.
 
 ### 2. Limitation of Liability
-To the fullest extent permitted by law, [Your Company Name] shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:
+To the fullest extent permitted by law, Yapplic shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:
 - Your use or inability to use the App;
 - Any unauthorized access to or use of our servers and/or any personal information stored therein;
 - Any bugs, viruses, or other harmful code that may be transmitted to or through the App;
@@ -275,11 +281,11 @@ To the fullest extent permitted by law, [Your Company Name] shall not be liable 
 
 ## Indemnification
 
-You agree to indemnify, defend, and hold harmless [Your Company Name], its affiliates, and their respective officers, directors, employees, and agents from and against any claims, liabilities, damages, losses, and expenses, including without limitation reasonable legal and accounting fees, arising out of or in any way connected with your access to or use of the App or your violation of these Terms.
+You agree to indemnify, defend, and hold harmless Yapplic, its affiliates, and their respective officers, directors, employees, and agents from and against any claims, liabilities, damages, losses, and expenses, including without limitation reasonable legal and accounting fees, arising out of or in any way connected with your access to or use of the App or your violation of these Terms.
 
 ## Governing Law
 
-These Terms shall be governed by and construed in accordance with the laws of [Your Jurisdiction], without regard to its conflict of law principles. You agree to submit to the exclusive jurisdiction of the courts located in [Your Jurisdiction] to resolve any legal matter arising from these Terms.
+These Terms shall be governed by and construed in accordance with the laws of Spain, without regard to its conflict of law principles. You agree to submit to the exclusive jurisdiction of the courts located in Spain to resolve any legal matter arising from these Terms.
 
 ## Changes to These Terms
 
