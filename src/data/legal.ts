@@ -71,7 +71,7 @@ Questions about privacy:
 
 Jordi Toda (trade name Yapplic)  
 Spain  
-[jordi.toda@yapplic.com](mailto:jordi.toda@yapplic.com)
+[info@yapplic.com](mailto:info@yapplic.com)
 `,
   },
   support: {
@@ -219,7 +219,7 @@ If you have any questions or concerns about our use of cookies, please contact u
 
 Jordi Toda (trade name Yapplic)  
 Spain  
-[jordi.toda@yapplic.com](mailto:jordi.toda@yapplic.com)
+[info@yapplic.com](mailto:info@yapplic.com)
 `,
   },
   termsAndConditions: {
@@ -301,7 +301,7 @@ If you have any questions or concerns about these Terms, please contact us at:
 
 Jordi Toda (trade name Yapplic)  
 Spain  
-[jordi.toda@yapplic.com](mailto:jordi.toda@yapplic.com)
+[info@yapplic.com](mailto:info@yapplic.com)
 `,
   },
 };
