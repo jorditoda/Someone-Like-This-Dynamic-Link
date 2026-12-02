@@ -1,0 +1,67 @@
+---
+import InvitePage from "@modules/invite";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { appStoreUrl, playStoreUrl, SITE } from "../site";
+import { pagePath, type Lang } from "../i18n";
+
+/**
+ * Pàgina d'invitació (/someonelikethis, /es/someonelikethis, /ca/someonelikethis).
+ * Les tres versions fan el mateix; només canvien les metadades Open Graph
+ * (títol, descripció i imatge), que és el que WhatsApp i les xarxes llegeixen
+ * per fer la vista prèvia de l'enllaç. Els robots no executen JS, així que
+ * aquestes metadades han de ser estàtiques: no poden dependre del ?code=.
+ */
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+
+const META: Record<Lang, { title: string; description: string }> = {
+  en: {
+    title: `You’re invited to a game of ${SITE.name}`,
+    description: "Tap the link to join the game. Party bingo with your friends.",
+  },
+  es: {
+    title: `Te han invitado a una partida de ${SITE.name}`,
+    description: "Toca el enlace para unirte a la partida. El bingo de fiesta con amigos.",
+  },
+  ca: {
+    title: `T’han convidat a una partida de ${SITE.name}`,
+    description: "Toca l’enllaç per unir-t’hi. El bingo de festa amb els amics.",
+  },
+};
+
+const { title, description } = META[lang];
+const alternates = {
+  en: pagePath("en", "someonelikethis"),
+  es: pagePath("es", "someonelikethis"),
+  ca: pagePath("ca", "someonelikethis"),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  path={alternates[lang]}
+  alternates={alternates}
+  ogImage={`/og-invite-${lang}.png`}
+  chrome={false}
+  noindex
+>
+  <Fragment slot="head">
+    <meta property="og:image:alt" content={title} />
+    <meta name="apple-itunes-app" content={`app-id=${SITE.appStoreId}`} />
+    <!-- Smart App Banner: l'app-argument ha de ser la URL actual (amb code o gameId). -->
+    <script is:inline define:vars={{ appStoreId: SITE.appStoreId }}>
+      document
+        .querySelector('meta[name="apple-itunes-app"]')
+        .setAttribute("content", "app-id=" + appStoreId + ", app-argument=" + window.location.href);
+    </script>
+  </Fragment>
+  <InvitePage
+    client:only="react"
+    config={{ appStoreLink: appStoreUrl(lang), googlePlayLink: playStoreUrl(lang) }}
+  />
+</BaseLayout>
