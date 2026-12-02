@@ -11,7 +11,7 @@ export const legal = {
 
 ## Who we are
 
-Someone Like This (the "App") is a mobile game published by Yapplic ("we", "us"). We are the controller of the personal data described below. You can contact us at [info@yapplic.com](mailto:info@yapplic.com).
+Someone Like This (the "App") is a mobile game provided by Jordi Toda, an individual operating under the trade name Yapplic ("we", "us"). We are the controller of the personal data described below. You can contact us at [info@yapplic.com](mailto:info@yapplic.com).
 
 ## What data we collect and why
 
@@ -59,15 +59,19 @@ If you are in the EEA or the UK, you have the right to access, correct, delete, 
 
 ## Children
 
-The App is not intended for children under 13, and we do not knowingly collect their data. If you think a child has given us personal data, contact us and we will delete it.
+The App is not intended for children under 14, and we do not knowingly collect their data. If you think a child has given us personal data, contact us and we will delete it.
 
 ## Changes
 
 We may update this policy. The effective date at the top shows the latest version. If a change is important, we will tell you in the App.
 
-## Contact
+## Owner / Contact
 
-Questions about privacy: [info@yapplic.com](mailto:info@yapplic.com).
+Questions about privacy:
+
+Jordi Toda (trade name Yapplic)  
+Spain  
+[info@yapplic.com](mailto:info@yapplic.com)
 `,
   },
   support: {
@@ -154,11 +158,11 @@ See also our [privacy policy](/privacy-policy).
     },
     content: `# Cookies Policy
 
-**Effective Date:** 17/12/2024
+**Effective Date:** 30 November 2026
 
 ## Introduction
 
-This Cookies Policy explains how Yapplic ("we," "our," or "us") uses cookies and similar technologies to recognize you when you visit our app, Like This (the "App"). It explains what these technologies are and why we use them, as well as your rights to control their use.
+Someone Like This (the "App") is provided by Jordi Toda, an individual operating under the trade name Yapplic ("we", "us"). This Cookies Policy explains how we use cookies and similar technologies to recognize you when you visit the App. It explains what these technologies are and why we use them, as well as your rights to control their use.
 
 ## What Are Cookies?
 
@@ -213,9 +217,9 @@ We may update this Cookies Policy from time to time. We will notify you of any c
 
 If you have any questions or concerns about our use of cookies, please contact us at:
 
-Yapplic
-Jordi Toda
-info@yapplic.com
+Jordi Toda (trade name Yapplic)  
+Spain  
+[info@yapplic.com](mailto:info@yapplic.com)
 `,
   },
   termsAndConditions: {
@@ -229,12 +233,12 @@ info@yapplic.com
 
 ## Introduction
 
-Welcome to Like This (the "App"). These Terms and Conditions ("Terms") govern your use of the App provided by Yapplic ("we," "our," or "us"). By accessing or using our App, you agree to be bound by these Terms. If you do not agree to these Terms, please do not use the App.
+Welcome to Someone Like This (the "App"). These Terms and Conditions ("Terms") govern your use of the App. Someone Like This is provided by Jordi Toda, an individual operating under the trade name Yapplic ("we", "us"). By accessing or using our App, you agree to be bound by these Terms. If you do not agree to these Terms, please do not use the App.
 
 ## Use of the App
 
 ### 1. Eligibility
-To use our App, you must be at least 13 years old and capable of entering into a legally binding agreement. By using the App, you represent and warrant that you meet these eligibility requirements.
+To use our App, you must be at least 14 years old and capable of entering into a legally binding agreement. By using the App, you represent and warrant that you meet these eligibility requirements.
 
 ### 2. User Accounts
 - **Registration:** You may be required to create an account to access certain features of the App. You must provide accurate and complete information when creating your account.
@@ -257,7 +261,7 @@ For purchases made on the App Store, [Apple's standard End User License Agreemen
 ## Intellectual Property
 
 ### 1. Ownership
-All content and materials available on the App, including but not limited to text, graphics, logos, and software, are the property of Yapplic or its licensors and are protected by intellectual property laws.
+All content and materials available on the App, including but not limited to text, graphics, logos, and software, are the property of Jordi Toda or the respective licensors and are protected by intellectual property laws.
 
 ### 2. License
 We grant you a limited, non-exclusive, non-transferable license to access and use the App for your personal, non-commercial use. This license is subject to your compliance with these Terms.
@@ -273,7 +277,7 @@ You may not:
 The App is provided on an "as is" and "as available" basis. We make no warranties or representations about the accuracy or completeness of the content available on or through the App. We disclaim all warranties, whether express or implied, including any warranties of merchantability, fitness for a particular purpose, and non-infringement.
 
 ### 2. Limitation of Liability
-To the fullest extent permitted by law, Yapplic shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:
+To the fullest extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:
 - Your use or inability to use the App;
 - Any unauthorized access to or use of our servers and/or any personal information stored therein;
 - Any bugs, viruses, or other harmful code that may be transmitted to or through the App;
@@ -281,7 +285,7 @@ To the fullest extent permitted by law, Yapplic shall not be liable for any indi
 
 ## Indemnification
 
-You agree to indemnify, defend, and hold harmless Yapplic, its affiliates, and their respective officers, directors, employees, and agents from and against any claims, liabilities, damages, losses, and expenses, including without limitation reasonable legal and accounting fees, arising out of or in any way connected with your access to or use of the App or your violation of these Terms.
+You agree to indemnify, defend, and hold harmless Jordi Toda from and against any claims, liabilities, damages, losses, and expenses, including without limitation reasonable legal and accounting fees, arising out of or in any way connected with your access to or use of the App or your violation of these Terms.
 
 ## Governing Law
 
@@ -291,13 +295,13 @@ These Terms shall be governed by and construed in accordance with the laws of Sp
 
 We may update these Terms from time to time. We will notify you of any changes by posting the new Terms on this page and updating the "Effective Date" above. Your continued use of the App after such changes signifies your acceptance of the revised Terms.
 
-## Contact Us
+## Owner / Contact
 
 If you have any questions or concerns about these Terms, please contact us at:
 
-Yapplic
-Jordi Toda
-info@yapplic.com
+Jordi Toda (trade name Yapplic)  
+Spain  
+[info@yapplic.com](mailto:info@yapplic.com)
 `,
   },
 };
