@@ -1,0 +1,63 @@
+<!doctype html>
+<!--
+  Plantilla de les imatges de vista prèvia de la invitació (public/og-invite-<lang>.png).
+  Parteix de public/og-<lang>.png (mateix mòbil i formes) i canvia el titular.
+  Per regenerar-les (des de l'arrel del repo):
+    for l in ca es en; do
+      "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless \
+        --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 \
+        --screenshot="public/og-invite-$l.png" "file://$PWD/scripts/og-invite.html?lang=$l"
+    done
+-->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+      body {
+        position: relative;
+        background: #eeeafb no-repeat 0 0 / 1200px 630px;
+        font-family: "Fredoka", ui-rounded, sans-serif;
+        color: #28224a;
+      }
+      /* Tapa el titular original; deixa el mòbil, les formes i "SOMEONE LIKE THIS". */
+      .cover {
+        position: absolute; left: 70px; top: 262px; width: 670px; height: 190px;
+        background: #eeeafb;
+      }
+      h1 {
+        position: absolute; left: 83px; top: 266px; margin: 0;
+        font-size: 82px; line-height: 88px; font-weight: 700; letter-spacing: -0.5px;
+      }
+      h1 span { color: #6246c8; display: block; }
+      .pill {
+        position: absolute; left: 83px; top: 474px;
+        background: #6246c8; color: #fff; border-radius: 999px;
+        padding: 14px 30px; font-size: 30px; font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cover"></div>
+    <h1 id="t"></h1>
+    <div class="pill" id="p"></div>
+    <script>
+      const T = {
+        ca: ["T’han convidat", "a una partida", "Toca l’enllaç per unir-t’hi"],
+        es: ["Te han invitado", "a una partida", "Toca el enlace para unirte"],
+        en: ["You’re invited", "to a game", "Tap the link to join"],
+      };
+      const lang = new URLSearchParams(location.search).get("lang") || "en";
+      const [a, b, c] = T[lang];
+      document.body.style.backgroundImage = `url(../public/og-${lang}.png)`;
+      document.getElementById("t").innerHTML = `${a}<span>${b}</span>`;
+      document.getElementById("p").textContent = c;
+    </script>
+  </body>
+</html>

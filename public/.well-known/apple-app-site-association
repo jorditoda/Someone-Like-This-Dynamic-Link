@@ -33,6 +33,20 @@
               "gameId": "?*"
             },
             "comment": "gameId, amb barra final"
+          },
+          {
+            "/": "/es/someonelikethis",
+            "?": {
+              "code": "??????"
+            },
+            "comment": "Invitació amb codi, versió es (vista prèvia en es)"
+          },
+          {
+            "/": "/ca/someonelikethis",
+            "?": {
+              "code": "??????"
+            },
+            "comment": "Invitació amb codi, versió ca (vista prèvia en ca)"
           }
         ]
       }
