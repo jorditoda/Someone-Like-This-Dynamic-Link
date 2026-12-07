@@ -4,6 +4,12 @@ on:
   push:
     branches: [master]
   workflow_dispatch:
+  # Reconstrueix la web cada setmana i en els dies de canvi de temporada, perquè la
+  # franja de Nadal de la portada (src/data/season.ts) aparegui i desaparegui sola.
+  schedule:
+    - cron: "0 5 * * 1" # cada dilluns a les 5:00 UTC
+    - cron: "0 5 1 12 *" # 1 de desembre
+    - cron: "0 5 8 1 *" # 8 de gener, després de Reis
 
 permissions:
   contents: read
