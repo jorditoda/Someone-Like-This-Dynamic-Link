@@ -18,6 +18,8 @@ export type OccasionPage = {
   intro: string[];
   situations: string[]; // 15-20, originals
   tip: string;
+  /** Imatge Open Graph pròpia (1200×630, a public/). Si no n'hi ha, la general de l'idioma. */
+  ogImage?: string;
 };
 
 export type Occasion = {
@@ -37,6 +39,7 @@ export const OCCASIONS: Occasion[] = [
     pages: {
       en: {
         slug: "christmas-dinner-bingo",
+        ogImage: "/og-christmas-en.png",
         seoTitle: "Christmas dinner bingo: free game for the family",
         seoDescription:
           "Turn Christmas dinner into a game. 18 funny situations to copy and a free Christmas dinner template to play with the family.",
@@ -69,7 +72,8 @@ export const OCCASIONS: Occasion[] = [
       },
       es: {
         slug: "bingo-cena-navidad",
-        seoTitle: "Bingo cena de Navidad: juego gratis en familia",
+        ogImage: "/og-christmas-es.png",
+        seoTitle: "Bingo de Navidad para la cena: juego gratis en familia",
         seoDescription:
           "Convierte la cena de Navidad en un juego. 18 situaciones divertidas para copiar y una plantilla gratis de Cena de Navidad para jugar en familia.",
         h1: "Bingo para la cena de Navidad",
@@ -101,7 +105,8 @@ export const OCCASIONS: Occasion[] = [
       },
       ca: {
         slug: "bingo-sopar-de-nadal",
-        seoTitle: "Bingo sopar de Nadal: joc gratis en família",
+        ogImage: "/og-christmas-ca.png",
+        seoTitle: "Bingo de Nadal per al sopar: joc gratis en família",
         seoDescription:
           "Converteix el sopar de Nadal en un joc. 18 situacions divertides per copiar i una plantilla gratis de Sopar de Nadal per jugar en família.",
         h1: "Bingo per al sopar de Nadal",
