@@ -14,14 +14,14 @@ interface Props {
   class?: string;
 }
 
-// Captures a src/assets/screenshots/<lang>/<name>.png. Per substituir-les per
+// Captures a src/assets/screenshots/<lang>/<name>.webp. Per substituir-les per
 // captures reals només cal sobreescriure els fitxers (mateix nom).
 const shots = import.meta.glob<{ default: ImageMetadata }>(
-  "../assets/screenshots/*/*.png",
+  "../assets/screenshots/*/*.webp",
   { eager: true },
 );
 const { lang, name, alt, priority = false, sizes = "(min-width: 768px) 320px, 70vw", class: className = "" } = Astro.props;
-const img = shots[`../assets/screenshots/${lang}/${name}.png`]?.default;
+const img = shots[`../assets/screenshots/${lang}/${name}.webp`]?.default;
 if (!img) throw new Error(`Captura no trobada: ${lang}/${name}`);
 ---
 

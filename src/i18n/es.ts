@@ -26,6 +26,12 @@ export default (name: string): Dict => ({
       sub: "Convierte cenas, bodas, viajes y partidos en un juego. Comparte un enlace, marca lo que pasa y gana la ronda.",
       storesNote: "Gratis para jugar en iPhone y Android.",
     },
+    season: {
+      title: "Bingos para estas fiestas",
+      intro: "Cena de Navidad, amigo invisible, Nochevieja y Reyes: elige la tuya y juega con tu gente.",
+      more: "Ver el bingo",
+      cta: "Descarga la app",
+    },
     how: {
       title: "Cómo funciona",
       intro: "Tres pasos y tu fiesta es un juego.",
@@ -33,20 +39,20 @@ export default (name: string): Dict => ({
         {
           title: "Crea la partida",
           text: "Elige una plantilla o escribe lo que seguro que va a pasar.",
-          shot: "04-create",
-          alt: `App ${name}: creando una partida con una lista de situaciones`,
+          shot: "05-create",
+          alt: `App ${name}: pantalla para crear una partida, con el nombre, el tipo de juego y la lista de cosas por encontrar`,
         },
         {
           title: "Comparte el enlace o el código",
           text: "Envía el enlace o el código de 6 letras. Tu gente entra en segundos.",
-          shot: "02-invite",
-          alt: `App ${name}: invitando a amigos con un enlace o un código de 6 letras`,
+          shot: "03-invite",
+          alt: `App ${name}: menú de la partida con el botón para compartir con los amigos y el código de la partida`,
         },
         {
           title: "Marca lo que pasa y gana",
-          text: "Cuando algo pasa, tócalo. Quien haga línea o bingo primero, gana.",
-          shot: "06-win",
-          alt: `App ${name}: el ganador de una ronda de bingo`,
+          text: "Cuando algo pasa, tócalo. Quien haga línea o bingo primero, gana. Después, comparte el cartón y pide la revancha.",
+          shot: "02-win",
+          alt: `App ${name}: pantalla de bingo ganado, con los botones para compartir el cartón y jugar la revancha`,
         },
       ],
     },
@@ -71,10 +77,10 @@ export default (name: string): Dict => ({
     },
     templates: {
       title: "Una plantilla para cada fiesta",
-      text: "¿No sabes qué escribir? Empieza con una plantilla y cambia lo que quieras.",
+      text: "¿No sabes qué escribir? Empieza con una plantilla y cambia lo que quieras. Puedes verla antes de desbloquearla.",
       free: "La Cena de Navidad es gratis.",
       paid: "Desbloquea las demás con un anuncio corto, una a una, o todas a la vez con Pro.",
-      alt: `App ${name}: lista de plantillas de partidas`,
+      alt: `App ${name}: vista previa de una plantilla de Nochevieja antes de desbloquearla`,
     },
     privacy: {
       title: "Privadas por defecto",
@@ -150,7 +156,7 @@ export default (name: string): Dict => ({
     ctaTitle: "Crea tu bingo ahora",
     ctaSub: "Gratis para jugar en iPhone y Android.",
     breadcrumbHome: "Inicio",
-    shotAlt: `App ${name}: cartón de bingo para una fiesta`,
+    shotAlt: `App ${name}: cartón de bingo de la Cena de Navidad con casillas marcadas y la clasificación de los jugadores`,
   },
   footer: {
     tagline: "Bingo de fiesta con amigos.",

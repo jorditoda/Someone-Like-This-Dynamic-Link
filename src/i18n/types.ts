@@ -16,6 +16,7 @@ export type Dict = {
   home: {
     seo: { title: string; description: string };
     hero: { h1: string; sub: string; storesNote: string };
+    season: { title: string; intro: string; more: string; cta: string };
     how: {
       title: string;
       intro: string;

@@ -26,6 +26,12 @@ export default (name: string): Dict => ({
       sub: "Converteix sopars, casaments, viatges i partits en un joc. Comparteix un enllaç, marca el que passa i guanya la ronda.",
       storesNote: "Gratis per jugar a iPhone i Android.",
     },
+    season: {
+      title: "Bingos per a aquestes festes",
+      intro: "Sopar de Nadal, amic invisible, Cap d'Any i Reis: tria la teva i juga amb la teva gent.",
+      more: "Veure el bingo",
+      cta: "Descarrega l'app",
+    },
     how: {
       title: "Com funciona",
       intro: "Tres passos i la teva festa és un joc.",
@@ -33,20 +39,20 @@ export default (name: string): Dict => ({
         {
           title: "Crea la partida",
           text: "Tria una plantilla o escriu el que segur que passarà.",
-          shot: "04-create",
-          alt: `App ${name}: creant una partida amb una llista de situacions`,
+          shot: "05-create",
+          alt: `App ${name}: pantalla per crear una partida, amb el nom, el tipus de joc i la llista de coses per trobar`,
         },
         {
           title: "Comparteix l'enllaç o el codi",
           text: "Envia l'enllaç o el codi de 6 lletres. La teva gent hi entra en segons.",
-          shot: "02-invite",
-          alt: `App ${name}: convidant amics amb un enllaç o un codi de 6 lletres`,
+          shot: "03-invite",
+          alt: `App ${name}: menú de la partida amb el botó per compartir amb els amics i el codi de la partida`,
         },
         {
           title: "Marca el que passa i guanya",
-          text: "Quan una cosa passa, toca-la. Qui faci línia o bingo primer, guanya.",
-          shot: "06-win",
-          alt: `App ${name}: el guanyador d'una ronda de bingo`,
+          text: "Quan una cosa passa, toca-la. Qui faci línia o bingo primer, guanya. Després, comparteix el cartó i demana la revenja.",
+          shot: "02-win",
+          alt: `App ${name}: pantalla de bingo guanyat, amb els botons per compartir el cartó i jugar la revenja`,
         },
       ],
     },
@@ -71,10 +77,10 @@ export default (name: string): Dict => ({
     },
     templates: {
       title: "Una plantilla per a cada festa",
-      text: "No saps què escriure? Comença amb una plantilla i canvia el que vulguis.",
+      text: "No saps què escriure? Comença amb una plantilla i canvia el que vulguis. Pots veure-la abans de desbloquejar-la.",
       free: "El Sopar de Nadal és gratis.",
       paid: "Desbloqueja les altres amb un anunci curt, una a una, o totes alhora amb Pro.",
-      alt: `App ${name}: llista de plantilles de partides`,
+      alt: `App ${name}: vista prèvia d'una plantilla de Cap d'Any abans de desbloquejar-la`,
     },
     privacy: {
       title: "Privades per defecte",
@@ -150,7 +156,7 @@ export default (name: string): Dict => ({
     ctaTitle: "Crea el teu bingo ara",
     ctaSub: "Gratis per jugar a iPhone i Android.",
     breadcrumbHome: "Inici",
-    shotAlt: `App ${name}: cartó de bingo per a una festa`,
+    shotAlt: `App ${name}: cartó de bingo del Sopar de Nadal amb les caselles marcades i la classificació dels jugadors`,
   },
   footer: {
     tagline: "Bingo de festa amb els amics.",

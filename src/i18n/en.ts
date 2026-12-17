@@ -26,6 +26,12 @@ export default (name: string): Dict => ({
       sub: "Turn dinners, weddings, trips and matches into a game. Share a link, mark what happens, win the round.",
       storesNote: "Free to play on iPhone and Android.",
     },
+    season: {
+      title: "Bingo for the holidays",
+      intro: "Christmas dinner, Secret Santa, New Year's Eve and Three Kings' Day: pick yours and play with your people.",
+      more: "See the bingo",
+      cta: "Get the app",
+    },
     how: {
       title: "How it works",
       intro: "Three steps and your party is a game.",
@@ -33,20 +39,20 @@ export default (name: string): Dict => ({
         {
           title: "Create the game",
           text: "Pick a template or write the things that are bound to happen.",
-          shot: "04-create",
-          alt: `${name} app: creating a game with a list of moments`,
+          shot: "05-create",
+          alt: `${name} app: the create game screen, with the name, the game type and the list of things to spot`,
         },
         {
           title: "Share the link or code",
           text: "Send the link or the 6-letter code. Your people join in seconds.",
-          shot: "02-invite",
-          alt: `${name} app: inviting friends with a link or a 6-letter code`,
+          shot: "03-invite",
+          alt: `${name} app: the game menu with the button to share with friends and the game code`,
         },
         {
           title: "Mark what happens and win",
-          text: "When something happens, tap it. First to get a line or bingo wins.",
-          shot: "06-win",
-          alt: `${name} app: the winner of a bingo round`,
+          text: "When something happens, tap it. First to get a line or bingo wins. Then share your card and ask for a rematch.",
+          shot: "02-win",
+          alt: `${name} app: the bingo win screen, with buttons to share the card and play a rematch`,
         },
       ],
     },
@@ -68,10 +74,10 @@ export default (name: string): Dict => ({
     },
     templates: {
       title: "A template for every party",
-      text: "Not sure what to write? Start from a ready-made template and change what you like.",
+      text: "Not sure what to write? Start from a ready-made template and change what you like. You can preview it before you unlock it.",
       free: "Christmas dinner is free.",
       paid: "Unlock the others with a short ad, one at a time, or all at once with Pro.",
-      alt: `${name} app: list of game templates`,
+      alt: `${name} app: preview of a New Year's Eve template before unlocking it`,
     },
     privacy: {
       title: "Private by default",
@@ -147,7 +153,7 @@ export default (name: string): Dict => ({
     ctaTitle: "Make your bingo now",
     ctaSub: "Free to play on iPhone and Android.",
     breadcrumbHome: "Home",
-    shotAlt: `${name} app: bingo card for a party`,
+    shotAlt: `${name} app: a Christmas dinner bingo card with marked squares and the player ranking`,
   },
   footer: {
     tagline: "Party bingo with your friends.",

@@ -7,6 +7,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import StoreButtons from "../StoreButtons.astro";
 import Shot from "../Shot.astro";
 import Testimonials from "./Testimonials.astro";
+import Season from "./Season.astro";
+import { isSeason } from "../../data/season";
 
 interface Props {
   lang: Lang;
@@ -75,6 +77,9 @@ const sectionTitle = "text-3xl font-extrabold md:text-4xl";
         </div>
       </div>
     </section>
+
+    <!-- Temporada (1 de desembre - 7 de gener, data de build) -->
+    {isSeason() && <Season lang={lang} />}
 
     <!-- Com funciona -->
     <section id="how-it-works" class="mx-auto max-w-screen-lg px-4 py-16">
@@ -147,7 +152,7 @@ const sectionTitle = "text-3xl font-extrabold md:text-4xl";
       <div class="mx-auto grid max-w-screen-lg items-center gap-10 px-4 py-16 md:grid-cols-2">
         <div class="mx-auto w-full max-w-[16rem] md:order-2">
           <div class="aspect-[1320/1900] overflow-hidden rounded-[1.5rem] shadow-lg">
-            <Shot lang={lang} name="03-templates" alt={h.templates.alt} sizes="256px" class="!h-full !rounded-none !shadow-none object-cover object-top" />
+            <Shot lang={lang} name="04-templates" alt={h.templates.alt} sizes="256px" class="!h-full !rounded-none !shadow-none object-cover object-top" />
           </div>
         </div>
         <div>
