@@ -54,6 +54,7 @@ export type Dict = {
     cookies: string;
     deleteAccount: string;
     rights: string;
+    moreApps: string;
   };
   stores: { appStore: string; googlePlay: string; appStoreAlt: string; googlePlayAlt: string };
 };

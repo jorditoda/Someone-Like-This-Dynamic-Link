@@ -9,6 +9,7 @@ interface Props {
 }
 const { lang, alternates } = Astro.props;
 const d = getDict(lang);
+const yapplic = `${SITE.companyUrl}/${lang === "en" ? "" : `${lang}/`}`;
 const legal = [
   { href: "/support", title: d.footer.support },
   { href: "/privacy-policy", title: d.footer.privacy },
@@ -25,6 +26,9 @@ const socials = Object.entries(SITE.socials) as [string, string][];
       <div>
         <a href={homePath(lang)} class="text-xl font-extrabold">{SITE.name}</a>
         <p class="mt-1 opacity-80">{d.footer.tagline}</p>
+        <a href={yapplic} class="mt-2 inline-flex min-h-11 items-center underline-offset-4 hover:underline">
+          {d.footer.moreApps}
+        </a>
       </div>
       <nav aria-label="Legal" class="flex flex-col md:items-end">
         {

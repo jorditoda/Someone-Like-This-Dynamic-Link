@@ -163,6 +163,7 @@ export default (name: string): Dict => ({
     cookies: "Cookies policy",
     deleteAccount: "Delete account",
     rights: "All rights reserved",
+    moreApps: "More apps by Yapplic",
   },
   stores: {
     appStore: "Download on the App Store",

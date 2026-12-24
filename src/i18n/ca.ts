@@ -166,6 +166,7 @@ export default (name: string): Dict => ({
     cookies: "Política de galetes",
     deleteAccount: "Esborrar el compte",
     rights: "Tots els drets reservats",
+    moreApps: "Més apps de Yapplic",
   },
   stores: {
     appStore: "Descarrega a l'App Store",
