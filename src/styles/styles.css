@@ -6,7 +6,7 @@
 html {
   scroll-padding-top: 5rem;
 }
-// Focus visible clar a tot el lloc.
+/* Focus visible clar a tot el lloc. */
 :focus-visible {
   outline: 3px solid theme("colors.primary");
   outline-offset: 2px;
