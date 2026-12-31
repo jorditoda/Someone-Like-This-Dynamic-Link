@@ -1,6 +1,5 @@
 import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
-import tailwind from "@astrojs/tailwind";
 
 import { cpSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -27,6 +26,8 @@ function indexForLocaleFolders() {
 
 // https://astro.build/config
 export default defineConfig({
+  // Keep the spaces between inline elements, as Astro 4 did.
+  compressHTML: true,
   site: "https://someonelikethis.yapplic.com",
   // Genera /someonelikethis.html (en comptes de /someonelikethis/index.html):
   // GitHub Pages el serveix a /someonelikethis sense redirigir a la barra final.
@@ -37,5 +38,5 @@ export default defineConfig({
     locales: ["en", "es", "ca"],
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [react(), tailwind(), indexForLocaleFolders()],
+  integrations: [react(), indexForLocaleFolders()],
 });

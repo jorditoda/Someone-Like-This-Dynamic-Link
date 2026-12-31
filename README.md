@@ -1,7 +1,7 @@
 # Someone Like This: web
 
 Web de l'app mòbil **Someone Like This** (bingo de festa per jugar amb amics i família):
-<https://someonelikethis.yapplic.com>. Astro 4 + Tailwind/daisyUI, pàgines estàtiques en
+<https://someonelikethis.yapplic.com>. Astro 7 + Tailwind/daisyUI, pàgines estàtiques en
 anglès (`/`), castellà (`/es/`) i català (`/ca/`).
 
 ## Executar-la
@@ -13,7 +13,7 @@ pnpm run check    # tipus
 pnpm run build    # genera dist/
 ```
 
-Cal Node 20 i pnpm 9.
+Cal Node 22 i pnpm 9.
 
 ## Desplegament
 
